@@ -1,0 +1,17 @@
+### DeepSeek pool (exp1_deepseek_vs_open_r), S = 0.477
+152 atoms; Herfindahl index H_inf = 0.0200
+T =   1   H_T = 0.6723   ell_T(Xi, S=0.477) = 0.9199
+T =   2   H_T = 0.4683   ell_T(Xi, S=0.477) = 0.5372
+T =   4   H_T = 0.3251   ell_T(Xi, S=0.477) = 0.4066
+T =   8   H_T = 0.2027   ell_T(Xi, S=0.477) = 0.3122
+T =  16   H_T = 0.1267   ell_T(Xi, S=0.477) = 0.2439
+T =  32   H_T = 0.0804   ell_T(Xi, S=0.477) = 0.1391
+
+### Qwen pool (exp1_qwen_vs_open_topp1b), S = 0.969
+152 atoms; Herfindahl index H_inf = 0.0198
+T =   1   H_T = 0.6192   ell_T(Xi, S=0.969) = 0.6438
+T =   2   H_T = 0.4821   ell_T(Xi, S=0.969) = 0.5208
+T =   4   H_T = 0.3383   ell_T(Xi, S=0.969) = 0.4420
+T =   8   H_T = 0.2141   ell_T(Xi, S=0.969) = 0.3500
+T =  16   H_T = 0.1320   ell_T(Xi, S=0.969) = 0.2276
+T =  32   H_T = 0.0802   ell_T(Xi, S=0.969) = 0.0978

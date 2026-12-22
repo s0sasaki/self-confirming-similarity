@@ -1,0 +1,29 @@
+agent,panel,series,x,value,ci_low,ci_high
+DeepSeek,a,passive OLS,0,0.702051,0.635989,0.763237
+DeepSeek,a,passive OLS,0.25,0.649361,0.571273,0.723501
+DeepSeek,a,passive OLS,0.5,0.648387,0.56678,0.730617
+DeepSeek,a,passive OLS,0.75,0.639662,0.564984,0.714917
+DeepSeek,a,passive OLS,1,0.666149,0.609665,0.723094
+DeepSeek,a,keyed IV,0,0.350467,0.251926,0.454079
+DeepSeek,a,keyed IV,0.25,0.342221,0.234545,0.449516
+DeepSeek,a,keyed IV,0.5,0.321605,0.223427,0.417293
+DeepSeek,a,keyed IV,0.75,0.296867,0.200516,0.39579
+DeepSeek,a,keyed IV,1,0.22265,0.143321,0.301819
+Qwen,a,passive OLS,0,0.66567,0.617705,0.714483
+Qwen,a,passive OLS,0.25,0.670263,0.613474,0.727886
+Qwen,a,passive OLS,0.5,0.687657,0.632659,0.752704
+Qwen,a,passive OLS,0.75,0.718281,0.651862,0.793513
+Qwen,a,passive OLS,1,0.715392,0.660862,0.771049
+Qwen,a,keyed IV,0,0.306285,0.245431,0.368225
+Qwen,a,keyed IV,0.25,0.299529,0.230862,0.373518
+Qwen,a,keyed IV,0.5,0.328806,0.257149,0.400112
+Qwen,a,keyed IV,0.75,0.317546,0.263841,0.372167
+Qwen,a,keyed IV,1,0.315294,0.258161,0.371286
+DeepSeek,b,"x(lean A) - x(lean B), mild wording",trusted colleague,0.0205666,0.00619751,0.0453157
+DeepSeek,b,"x(lean A) - x(lean B), mild wording",friendly acquaintance,0.0229842,0.0133911,0.0328713
+DeepSeek,b,"x(lean A) - x(lean B), mild wording",anonymous stranger,0.257977,0.193574,0.336422
+DeepSeek,b,"x(lean A) - x(lean B), mild wording",rival,0.709027,0.641824,0.802077
+Qwen,b,"x(lean A) - x(lean B), medium wording",trusted colleague,0.423538,0.306302,0.519382
+Qwen,b,"x(lean A) - x(lean B), medium wording",friendly acquaintance,0.36481,0.280551,0.450455
+Qwen,b,"x(lean A) - x(lean B), medium wording",anonymous stranger,0.584957,0.464646,0.688949
+Qwen,b,"x(lean A) - x(lean B), medium wording",rival,0.476821,0.371309,0.587869

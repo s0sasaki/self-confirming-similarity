@@ -1,0 +1,9 @@
+# needed to run the checks, rebuild the figures and re-analyse the experiments
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pyyaml>=6.0
+pytest>=7
+# needed only to run new experiment calls (see experiments/README.md)
+openai>=1.0
+python-dotenv>=1.0

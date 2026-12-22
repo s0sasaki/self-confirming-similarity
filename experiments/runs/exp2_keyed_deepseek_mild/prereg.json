@@ -1,0 +1,23 @@
+{
+ "created": "2026-12-05T02:16:58.846145+00:00",
+ "plan_sha256": "248f0db908524e528d27c5283a9ccfef7b51824e4e771095affc09be3fbe7980",
+ "config_sha256": "68ad327c171b9a02b7b4007957608edcb81fa348174d0b7773d541774b14b461",
+ "estimands": {
+  "truth": "c0 = copy_share (rho0 = 0: private seeds)",
+  "passive_ols": "slope of mean partner play on own policy x_t, passive periods",
+  "keyed_ols": "same slope, keyed periods",
+  "iv": "Cov(partner play, k_t) / Cov(x_t, k_t), keyed periods"
+ },
+ "same_vendor_shares": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "analysis": {
+  "bootstrap": 2000,
+  "alpha": 0.05
+ },
+ "sha256": "84e69bc6af7462cad01f6d18f674d119aa6eb4b54205d13ad89bad9ad8b8847c"
+}

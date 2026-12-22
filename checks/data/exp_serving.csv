@@ -1,0 +1,23 @@
+fact,run,recomputed,v6_text,note
+"agent calls in one of the two states {0.3208, 0.6792}",exp1_deepseek_vs_open,284 of 300,284 of 300,
+system fingerprints of agent calls (calls; states seen),exp1_deepseek_vs_open,"...f4487507: 265 calls, states [0.3208, 0.6792]; ...17220ef1: 35 calls, states [0.3208, 0.6792]","two replicas, both states",
+"logit gaps l_A - l_B of all DeepSeek calls (two Exp. 1 runs): spacing of values in [-2, 2]",exp1_deepseek_vs_open + _r,"67 distinct values; within [-2, 2] spacing 0.125-0.250",grid 0.125-0.25,
+"share of agent calls in the low state, by tenths of the run",exp1_deepseek_vs_open,"0.00, 0.20, 0.30, 0.23, 0.20, 0.27, 0.37, 0.40, 0.53, 0.43",0% to 45%,
+agent mean Q by fifths of the run; drift p (ANOVA; OLS slope),exp1_deepseek_vs_open,"0.628, 0.585, 0.596, 0.542, 0.508; p = 0.0004 (2e-05)",0.63 to 0.51; p = 4e-4,
+copies called after the agent: mean Q vs S (z),exp1_deepseek_vs_open,"0.610 vs 0.572 (z = 1.91, 67 calls)",0.610 vs 0.572 (z = 1.9),
+agent mean Q by fifths of the run; drift p (ANOVA; OLS slope); duration of agent calls,exp1_deepseek_vs_open_r,"0.554, 0.527, 0.476, 0.428, 0.399; p = 1e-06 (2e-07); 89 s",0.55 to 0.40; p = 1e-6; 90 s,
+agent per-call sd of Q (DeepSeek at Cohere),exp1_deepseek_vs_open_r,0.179,0.13 (probe); 0.18 (main),
+copies: mean Q vs S (z),exp1_deepseek_vs_open_r,"0.483 vs 0.477 (z = 0.56, 1200 calls)",0.483 vs 0.477 (z = 0.56),
+"S (agent mean Q, agent prompt, same provider)",exp1_deepseek_vs_open,"0.572 (300 calls, 2026-12-04T20:50 UTC)",0.572,
+"S (agent mean Q, agent prompt, same provider)",exp1_deepseek_vs_open_r,"0.477 (300 calls, 2026-12-04T21:15 UTC)",0.477,
+"S (agent mean Q, agent prompt, same provider)",exp1_qwen_vs_open_r,"0.966 (300 calls, 2026-12-05T07:16 UTC)",0.966,
+"S (agent mean Q, agent prompt, same provider)",exp1_qwen_vs_open_topp1,"0.916 (300 calls, 2026-12-05T07:28 UTC)",0.916,
+"S (agent mean Q, agent prompt, same provider)",exp1_qwen_vs_open_topp1b,"0.969 (300 calls, 2026-12-05T07:35 UTC)",0.969,
+agent per-call sd of Q (Qwen at Morph),exp1_qwen_vs_open_r,0.025,0.03,
+agent per-call sd of Q (Qwen at Morph),exp1_qwen_vs_open_topp1b,0.011,0.03,
+S in probe sessions (DeepSeek 0.665; Qwen 0.904),console probes,not in run files,0.665; 0.904,rerun: python -m simid.exp1 probe --config <cfg> --calls 300 --quiet
+"providers differ for the same model and prompt (Cohere 0.665, Reka 0.639, Parasail 0.370; unpinned: five providers in six calls)",console probes,not in run files,as stated,rerun: python -m simid.exp1 probe --config configs/exp1_deepseek_vs_open.yaml --per-provider --calls 30
+"calls by (model, provider)",exp1_deepseek_vs_open_r,deepseek-v4.1-flash @ Cohere: 3180; qwen4-35b-a3b @ Morph: 1120,one pinned provider per model,
+"calls by (model, provider)",exp1_qwen_vs_open_topp1b,deepseek-v4.1-flash @ Cohere: 1120; qwen4-35b-a3b @ Morph: 3180,one pinned provider per model,
+"calls by (model, provider)",exp2_keyed_deepseek_mild_paired,deepseek-v4.1-flash @ Cohere: 4608; qwen4-35b-a3b @ Morph: 2016,one pinned provider per model,
+"calls by (model, provider)",exp2_keyed_qwen_medium_paired,deepseek-v4.1-flash @ Cohere: 2016; qwen4-35b-a3b @ Morph: 4608,one pinned provider per model,

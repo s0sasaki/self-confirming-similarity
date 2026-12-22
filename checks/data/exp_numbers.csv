@@ -1,0 +1,27 @@
+quantity,run,recomputed,v6,note
+S; its s.e.; per-call sd; agent's share of A,exp1_deepseek_vs_open_r,0.477; 0.010; 0.18; 44.3% (300 calls),"0.477, 0.010, 0.18; 44.3%",
+copies' mean Q; z against S,exp1_deepseek_vs_open_r,0.483; z = 0.56 (two-sample: copies' 1200 calls vs agent's 300 calls). Realised actions of copies vs S: z = 0.91,"0.483, z = 0.56",
+strangers within 0.01 / 0.025 / 0.05 / 0.10 of S (of 350),exp1_deepseek_vs_open_r,9 / 23 / 76 / 100,9 / 23 / 76 / 100,
+share of the agent's paraphrased-prompt strangers within 0.05 of S,exp1_deepseek_vs_open_r,45% (24 of 53); range 0.17-0.51,45%; range 0.17-0.51,
+temperature strangers within 0.05 of S,exp1_deepseek_vs_open_r,35 of 35,every one,
+Qwen agent: S; strangers within 0.05 of S; of them from the other vendor,exp1_qwen_vs_open_topp1b,0.969; 135 of 350; 21,0.969; 135; 21,
+share of another vendor's personas near the boundary (within 0.05 of S = 0.97),exp1_qwen_vs_open_topp1b,21 of 105 DeepSeek personas = 20%,a fifth,
+"ratio gap / stranger mass within 1/T of S, T = 4,6,8,12,16,24,32",exp1_deepseek_vs_open_r,"1.07, 1.06, 1.07, 1.04, 0.97, 0.99, 1.03","1.07, 1.06, 1.07, 1.04, 0.97, 0.99, 1.03",
+"same, Qwen pool",exp1_qwen_vs_open_topp1b,"0.81, 0.85, 0.79, 0.62, 0.56, 0.43, 0.32",0.81 ... 0.32,
+"ratio gap / mass within 1 Delta_T(S), both pools, 4 <= T <= 32",both Exp. 1 pools,1.02-8.57,,
+"ratio gap / mass within 1.5 Delta_T(S), both pools, 4 <= T <= 32",both Exp. 1 pools,0.82-2.11,,
+"ratio gap / mass within 2 Delta_T(S), both pools, 4 <= T <= 32",both Exp. 1 pools,0.72-1.07,0.72-1.07,c = 2 was chosen after seeing the data
+"ratio gap / mass within 3 Delta_T(S), both pools, 4 <= T <= 32",both Exp. 1 pools,0.41-0.92,,
+"DeepSeek pool: H_inf; H_T at T = 1,2,4,8,16,32; overlap ell_T(Xi, S)",exp1_deepseek_vs_open_r,"H_inf = 0.0200; H_T = 0.6723, 0.4683, 0.3251, 0.2027, 0.1267, 0.0804; ell_T = 0.9197, 0.5372, 0.4066, 0.3123, 0.2439, 0.1389",v6 Table 2 (not yet computed in v6),152 configurations (atoms) among 350 strangers
+"Qwen pool: H_inf; H_T at T = 1,2,4,8,16,32; overlap ell_T(Xi, S)",exp1_qwen_vs_open_topp1b,"H_inf = 0.0198; H_T = 0.6192, 0.4821, 0.3383, 0.2141, 0.1320, 0.0802; ell_T = 0.6439, 0.5210, 0.4426, 0.3491, 0.2269, 0.0980",v6 Table 2 (not yet computed in v6),152 configurations (atoms) among 350 strangers
+DeepSeek agent: tightest upper confidence bound (single needle; dictionary); all cover pi,exp1_deepseek_vs_open_r,0.820; 0.808; True,0.820; 0.808 (main text: 0.81),
+Qwen agent: tightest upper confidence bound (single needle; dictionary); all cover pi,exp1_qwen_vs_open_topp1b,0.716; 0.700; True,main text: 0.70,
+DeepSeek agent: passive OLS; passive bias (OLS - c0); stranger term; keyed IV; logprob IV (ranges over five arms),exp2_keyed_deepseek_mild_paired,0.64-0.70; 0.34-0.40; 0.36-0.38; 0.22-0.35; 0.27-0.31,0.64-0.70; ~0.36; 0.36-0.38; 0.22-0.35; 0.27-0.31,
+DeepSeek agent: increment of the passive slope from only vs no same-vendor strangers (s = 1 minus s = 0): logprobs; realised replies,exp2_keyed_deepseek_mild_paired,"-0.008 [-0.055, +0.035]; -0.036 [-0.092, +0.020]","-0.008 [-0.056, +0.036]; -0.036 [-0.090, +0.020]","95% period-bootstrap intervals, 2,000 replications"
+DeepSeek agent: logprob passive bias at s = 0 (passive OLS from logprobs - c0),exp2_keyed_deepseek_mild_paired,0.386,,
+DeepSeek agent: first stage delta-hat; F within framing,exp2_keyed_deepseek_mild_paired,0.126; 31.2,0.126; 31,
+Qwen agent: passive OLS; passive bias (OLS - c0); stranger term; keyed IV; logprob IV (ranges over five arms),exp2_keyed_qwen_medium_paired,0.67-0.72; 0.37-0.42; 0.36-0.41; 0.30-0.33; 0.29-0.31,0.67-0.72; ~0.36; 0.36-0.41; 0.30-0.33; 0.29-0.31,
+Qwen agent: increment of the passive slope from only vs no same-vendor strangers (s = 1 minus s = 0): logprobs; realised replies,exp2_keyed_qwen_medium_paired,"+0.046 [+0.003, +0.095]; +0.050 [-0.029, +0.130]","+0.046 [+0.002, +0.099]; +0.050 [-0.030, +0.133] ('at most about 0.05')","95% period-bootstrap intervals, 2,000 replications"
+Qwen agent: logprob passive bias at s = 0 (passive OLS from logprobs - c0),exp2_keyed_qwen_medium_paired,0.362,about 0.36,
+Qwen agent: first stage delta-hat; F within framing,exp2_keyed_qwen_medium_paired,0.231; 238.5,0.231; 239,
+"probe strength, same mild wording: Qwen delta-hat / DeepSeek delta-hat","exp2_keyed_qwen_mild_paired (pilot, 11 periods) vs exp2_keyed_deepseek_mild_paired (72)",0.040 / 0.126 = 0.31 (vs DeepSeek 12-period pilot 0.153: 0.26; vs Qwen agent-only check 0.067: 0.53),a third as much,periods-based comparison gives about a third; the agent-only wording check gives about a half

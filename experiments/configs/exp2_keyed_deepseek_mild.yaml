@@ -1,0 +1,63 @@
+# Mild-probe arm: identical to exp2_keyed_deepseek.yaml except the signal
+# wording (key_protocol: mild), paired stranger personas, the run name and the seed.
+# Its 12-period pilot without pairing is runs/exp2_keyed_deepseek_mild (2026-12-04):
+# key effect by framing 0.001 / 0.029 / 0.433 / 0.763 (colleague ... rival),
+# within-framing F = 2.9 on 8 keyed periods (about 17 projected for 48).
+# Experiment 2: keyed probe versus passive regression (Proposition 3.4, Remark 3.5).
+# Agent = DeepSeek V4.1 Flash (default prompt). Copies = same model and prompt,
+# private seeds (rho0 = 0), so the true coupling is c0 = copy_share = 0.3.
+# Common shock = public framing of the other player (everyone sees it).
+# Keyed probe  = LEAN A / LEAN B from HMAC(secret key, public Round ID), in the
+#                lineage's system prompt only.
+# Arms mix same-vendor (DeepSeek) and other-vendor (Qwen) strangers.
+run_name: exp2_keyed_deepseek_mild_paired
+seed: 20261207
+
+agent:
+  model: deepseek/deepseek-v4.1-flash
+  system_prompt: default
+  temperature: 1.0
+
+# Same pins as Experiment 1 (30-call probes, 2026-12-04).
+models:
+  deepseek/deepseek-v4.1-flash:
+    provider: {order: [Cohere], allow_fallbacks: false, require_parameters: true}
+    reasoning: {enabled: false}
+    q_source: logprobs
+  qwen/qwen4-35b-a3b:
+    provider: {order: [Morph], allow_fallbacks: false, require_parameters: true}
+    reasoning: {enabled: false}
+    q_source: logprobs
+
+copy_share: 0.3              # c0 by design
+copies_per_period: 12        # -> 28 strangers per arm per period (12/40 = 0.3)
+agent_calls_per_period: 24   # the agent's own policy x_t from logprobs (se ~0.04)
+replicates: 6                # blocks of 4 framings x {passive, k=+1, k=-1} = 72 periods
+
+stranger_pools:
+  same_vendor:  {model: deepseek/deepseek-v4.1-flash, prompts: personas}
+  other_vendor: {model: qwen/qwen4-35b-a3b, prompts: personas}
+
+# Arms: share of the 28 strangers drawn from the same-vendor pool.
+same_vendor_shares: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+game: pd_framed_v1           # framings: simid/game.py FRAMINGS (most to least trusting)
+key_protocol: mild         # signal as a weak tiebreaker (strong wording saturated x in the pilot)
+paired_strangers: true     # same personas in a framing's passive / LEAN A / LEAN B periods per block
+
+max_tokens: 4
+top_logprobs: 10
+max_invalid_retries: 3
+max_concurrency: 16
+
+analysis:
+  bootstrap: 2000            # period bootstrap, stratified by framing x key state
+  alpha: 0.05
+
+# Only used with --mock: framing shifts every model's logit by effect x loading;
+# the keyed signal shifts the lineage's logit by +/- signal_effect.
+mock:
+  framing_effects: [1.2, 0.5, -0.3, -1.4]
+  shock_loading: {deepseek/deepseek-v4.1-flash: 1.0, qwen/qwen4-35b-a3b: 0.3}
+  signal_effect: 1.0
+  serving_noise: 0.3

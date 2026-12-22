@@ -1,0 +1,5 @@
+run,numbers_compared,max_abs_difference,where,stored_only
+exp1_deepseek_vs_open_r,289,8.22e-10,/by_T[1]/split/oracle_sd,0
+exp1_qwen_vs_open_topp1b,355,8.98e-11,/by_T[2]/window/oracle_sd,0
+exp2_keyed_deepseek_mild_paired,205,0,/x_measurement/reliability_passive,0
+exp2_keyed_qwen_medium_paired,205,0,/x_measurement/reliability_passive,0

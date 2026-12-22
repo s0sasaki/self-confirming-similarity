@@ -1,0 +1,23 @@
+{
+ "created": "2026-12-05T07:16:21.449650+00:00",
+ "population_sha256": "f98f344fda2e63edbeb7eb4312dc6105d09ea831356b8b9912cec89fca859dc1",
+ "config_sha256": "0493b3ced818dc97f2c0deda1bf8616dd2dfcdac13f7b75be6793a612d0ce6ac",
+ "analysis": {
+  "T_list": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "T_primary": 6,
+  "alpha": 0.05,
+  "window_h": null,
+  "split_tau": null,
+  "needle_dictionary_m": null
+ },
+ "sha256": "0729edab0b2f8194c8005af5ad7d06c7eab7304b152d32c24ba1660bbc1bc32e"
+}

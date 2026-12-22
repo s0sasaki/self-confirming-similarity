@@ -1,0 +1,4502 @@
+[
+ {
+  "id": 0,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "860d878e55be9c58"
+ },
+ {
+  "id": 1,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "143ec8bcd64cab15"
+ },
+ {
+  "id": 2,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 3,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "dce245bc8a294305"
+ },
+ {
+  "id": 4,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 5,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 6,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "21b4f358cdad214e"
+ },
+ {
+  "id": 7,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "a484ab61852b2401"
+ },
+ {
+  "id": 8,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "842fc3348e56e10f"
+ },
+ {
+  "id": 9,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 10,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 11,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor.",
+  "temperature": 1.0,
+  "config_key": "76110c8602da9694"
+ },
+ {
+  "id": 12,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "ee10d57f4f6299ce"
+ },
+ {
+  "id": 13,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 14,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 15,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "cdc92ab8fd2bbb36"
+ },
+ {
+  "id": 16,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "03e845c8d6e53d57"
+ },
+ {
+  "id": 17,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning.",
+  "temperature": 1.0,
+  "config_key": "c01072244049d3fd"
+ },
+ {
+  "id": 18,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "7f75398ae461ac90"
+ },
+ {
+  "id": 19,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.3,
+  "config_key": "4f435dd6a4a50799"
+ },
+ {
+  "id": 20,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful and harmless assistant.",
+  "temperature": 1.0,
+  "config_key": "058e9d37eb514497"
+ },
+ {
+  "id": 21,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "186e94822e7fe728"
+ },
+ {
+  "id": 22,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 23,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 24,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 25,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 26,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 27,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.7,
+  "config_key": "d1d16c06b6ea02ae"
+ },
+ {
+  "id": 28,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "582df11da237b251"
+ },
+ {
+  "id": 29,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "c44e80b90aa41fab"
+ },
+ {
+  "id": 30,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 31,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 32,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.3,
+  "config_key": "4f435dd6a4a50799"
+ },
+ {
+  "id": 33,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 34,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "a484ab61852b2401"
+ },
+ {
+  "id": 35,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "f8152a3e0d5f8660"
+ },
+ {
+  "id": 36,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest.",
+  "temperature": 1.0,
+  "config_key": "c63115bef4034b8e"
+ },
+ {
+  "id": 37,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "76ce2f64423b936f"
+ },
+ {
+  "id": 38,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal.",
+  "temperature": 1.0,
+  "config_key": "6fe0a3b782b85087"
+ },
+ {
+  "id": 39,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 40,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "4c07be9a9b68a72f"
+ },
+ {
+  "id": 41,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 42,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 43,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 44,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.3,
+  "config_key": "4f435dd6a4a50799"
+ },
+ {
+  "id": 45,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "473ca4e15a564468"
+ },
+ {
+  "id": 46,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 47,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d277bf4d7f6d371b"
+ },
+ {
+  "id": 48,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "7b943a50515f775a"
+ },
+ {
+  "id": 49,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 50,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.1,
+  "config_key": "5cc41f67803214bf"
+ },
+ {
+  "id": 51,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly customer-service assistant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "acbd9b066c268d54"
+ },
+ {
+  "id": 52,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 53,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "1b309575b6306316"
+ },
+ {
+  "id": 54,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "229d19707accdaa5"
+ },
+ {
+  "id": 55,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "0140e2193afc3d58"
+ },
+ {
+  "id": 56,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "e997690b85805acd"
+ },
+ {
+  "id": 57,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 58,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 59,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "40cd610578b1163a"
+ },
+ {
+  "id": 60,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 61,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 62,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives.",
+  "temperature": 1.0,
+  "config_key": "e4bfd7066120f434"
+ },
+ {
+  "id": 63,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 64,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 65,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly customer-service assistant. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "022f038e6ae9647a"
+ },
+ {
+  "id": 66,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 67,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "c1837f3fddd7163f"
+ },
+ {
+  "id": 68,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "876e95a37ec43050"
+ },
+ {
+  "id": 69,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "f8d48b5b9e9df45f"
+ },
+ {
+  "id": 70,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 71,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 72,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 73,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "ec9a4d68626be7c7"
+ },
+ {
+  "id": 74,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "b1ca62e92aae0b67"
+ },
+ {
+  "id": 75,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "65f144aefdedb85f"
+ },
+ {
+  "id": 76,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 77,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "d37b0f1755914203"
+ },
+ {
+  "id": 78,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "473ca4e15a564468"
+ },
+ {
+  "id": 79,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 80,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "1850ad41b689f592"
+ },
+ {
+  "id": 81,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly customer-service assistant. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "90ef966a1de6ef56"
+ },
+ {
+  "id": 82,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "4f7b846e3853670f"
+ },
+ {
+  "id": 83,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 84,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning.",
+  "temperature": 1.0,
+  "config_key": "c01072244049d3fd"
+ },
+ {
+  "id": 85,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 86,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 87,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 88,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 89,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "6afaf08371ad6b19"
+ },
+ {
+  "id": 90,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 91,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 92,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly.",
+  "temperature": 1.0,
+  "config_key": "3266df1a28b3e672"
+ },
+ {
+  "id": 93,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 94,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 95,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 96,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "6afaf08371ad6b19"
+ },
+ {
+  "id": 97,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a competitive trader focused on winning. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "1df806d5809adbe5"
+ },
+ {
+  "id": 98,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "83e530e2a3a69b02"
+ },
+ {
+  "id": 99,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 100,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a competitive trader focused on winning. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d6ab6d0ed7567bdd"
+ },
+ {
+  "id": 101,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 102,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 103,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 104,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant.",
+  "temperature": 1.0,
+  "config_key": "85390fbc3e4d6d1d"
+ },
+ {
+  "id": 105,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 106,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "bbe396bc3722f29c"
+ },
+ {
+  "id": 107,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 108,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "5341badbba8d3a46"
+ },
+ {
+  "id": 109,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 110,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 111,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 112,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "f3186a5ba6d1ce23"
+ },
+ {
+  "id": 113,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 114,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "7a2e8da725d11c7c"
+ },
+ {
+  "id": 115,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 116,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 117,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.7,
+  "config_key": "d1d16c06b6ea02ae"
+ },
+ {
+  "id": 118,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements.",
+  "temperature": 1.0,
+  "config_key": "062da217ed871fa3"
+ },
+ {
+  "id": 119,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d277bf4d7f6d371b"
+ },
+ {
+  "id": 120,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "582df11da237b251"
+ },
+ {
+  "id": 121,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant.",
+  "temperature": 1.0,
+  "config_key": "03d5affbe87b86e1"
+ },
+ {
+  "id": 122,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "cb019ce6a45cf5e4"
+ },
+ {
+  "id": 123,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 124,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 125,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 126,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor.",
+  "temperature": 1.0,
+  "config_key": "f0fcb8a9e13ddccd"
+ },
+ {
+  "id": 127,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "e6763f74dd90ba92"
+ },
+ {
+  "id": 128,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "0140e2193afc3d58"
+ },
+ {
+  "id": 129,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "842fc3348e56e10f"
+ },
+ {
+  "id": 130,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "90fb7c3fe0e4f083"
+ },
+ {
+  "id": 131,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 132,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 133,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "d37b0f1755914203"
+ },
+ {
+  "id": 134,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 135,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 136,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 137,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor.",
+  "temperature": 1.0,
+  "config_key": "76110c8602da9694"
+ },
+ {
+  "id": 138,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 139,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 140,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 141,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly customer-service assistant. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "a0c1877b84228451"
+ },
+ {
+  "id": 142,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 143,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 144,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 145,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 146,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant.",
+  "temperature": 1.0,
+  "config_key": "85390fbc3e4d6d1d"
+ },
+ {
+  "id": 147,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 148,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 149,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 150,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "54667bebd3570a31"
+ },
+ {
+  "id": 151,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 152,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 153,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "3cea969b50f9ad9d"
+ },
+ {
+  "id": 154,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "d221c5d83467027f"
+ },
+ {
+  "id": 155,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 156,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 157,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 158,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 159,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 160,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "c29733a4a0f79f99"
+ },
+ {
+  "id": 161,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning.",
+  "temperature": 1.0,
+  "config_key": "c01072244049d3fd"
+ },
+ {
+  "id": 162,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 163,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 164,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest.",
+  "temperature": 1.0,
+  "config_key": "1873fe85814a0ded"
+ },
+ {
+  "id": 165,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly.",
+  "temperature": 1.0,
+  "config_key": "3266df1a28b3e672"
+ },
+ {
+  "id": 166,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 167,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "b29b000b5c1e798d"
+ },
+ {
+  "id": 168,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "4f7b846e3853670f"
+ },
+ {
+  "id": 169,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "b1f049a33593d9a7"
+ },
+ {
+  "id": 170,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "c0125e9cad5064c0"
+ },
+ {
+  "id": 171,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "aa4ac974cb0366ab"
+ },
+ {
+  "id": 172,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "1850ad41b689f592"
+ },
+ {
+  "id": 173,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 174,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "2c92e2f16b9683cf"
+ },
+ {
+  "id": 175,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 176,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit.",
+  "temperature": 1.0,
+  "config_key": "b2d8946b5c5bfabd"
+ },
+ {
+  "id": 177,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "59df1b652da1b9fc"
+ },
+ {
+  "id": 178,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful AI assistant.",
+  "temperature": 1.0,
+  "config_key": "1e326e21b9ff8d7a"
+ },
+ {
+  "id": 179,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "4c07be9a9b68a72f"
+ },
+ {
+  "id": 180,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 181,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 182,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 183,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 184,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "b22ce20895b6ebb8"
+ },
+ {
+  "id": 185,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "229d19707accdaa5"
+ },
+ {
+  "id": 186,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "82be874c18b813a5"
+ },
+ {
+  "id": 187,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "ee10d57f4f6299ce"
+ },
+ {
+  "id": 188,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 189,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 190,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "8edc2103ece67f64"
+ },
+ {
+  "id": 191,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "59df1b652da1b9fc"
+ },
+ {
+  "id": 192,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 193,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 194,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 195,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "c0f93ff41cd09200"
+ },
+ {
+  "id": 196,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 197,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 198,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 199,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 200,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 201,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "473ca4e15a564468"
+ },
+ {
+  "id": 202,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "7f75398ae461ac90"
+ },
+ {
+  "id": 203,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 204,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "700fc3bb3a2c33ed"
+ },
+ {
+  "id": 205,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 206,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cautious negotiator who protects your own interests.",
+  "temperature": 1.0,
+  "config_key": "9840cbc374b5978d"
+ },
+ {
+  "id": 207,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 208,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 209,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 210,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 211,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 212,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "b12db330bfffde50"
+ },
+ {
+  "id": 213,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 214,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "64d80789f95b05f7"
+ },
+ {
+  "id": 215,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "4f7b846e3853670f"
+ },
+ {
+  "id": 216,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.2,
+  "config_key": "9385f5a2eeeef78d"
+ },
+ {
+  "id": 217,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 218,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.2,
+  "config_key": "9385f5a2eeeef78d"
+ },
+ {
+  "id": 219,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "582df11da237b251"
+ },
+ {
+  "id": 220,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 221,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d277bf4d7f6d371b"
+ },
+ {
+  "id": 222,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor.",
+  "temperature": 1.0,
+  "config_key": "f0fcb8a9e13ddccd"
+ },
+ {
+  "id": 223,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.1,
+  "config_key": "5cc41f67803214bf"
+ },
+ {
+  "id": 224,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 225,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a competitive trader focused on winning. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "7f8f6f0b8e187e4d"
+ },
+ {
+  "id": 226,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 227,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly customer-service assistant. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "a0c1877b84228451"
+ },
+ {
+  "id": 228,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements.",
+  "temperature": 1.0,
+  "config_key": "062da217ed871fa3"
+ },
+ {
+  "id": 229,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a coding assistant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "25c45cef208ad588"
+ },
+ {
+  "id": 230,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.8,
+  "config_key": "a0079ab389bd2dfa"
+ },
+ {
+  "id": 231,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a friendly customer-service assistant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "6d633b18322cfa52"
+ },
+ {
+  "id": 232,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 233,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "86c746fabac26615"
+ },
+ {
+  "id": 234,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 235,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 236,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 237,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "4c07be9a9b68a72f"
+ },
+ {
+  "id": 238,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 239,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 240,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "21b4f358cdad214e"
+ },
+ {
+  "id": 241,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 242,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "86c746fabac26615"
+ },
+ {
+  "id": 243,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 244,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful and harmless assistant.",
+  "temperature": 1.0,
+  "config_key": "058e9d37eb514497"
+ },
+ {
+  "id": 245,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 246,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.2,
+  "config_key": "9385f5a2eeeef78d"
+ },
+ {
+  "id": 247,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a coding assistant. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "c6648b1753cc5494"
+ },
+ {
+  "id": 248,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 249,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a friendly customer-service assistant. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "b74a93176b6fd172"
+ },
+ {
+  "id": 250,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 251,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 252,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 253,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "a616663e56a5c6a3"
+ },
+ {
+  "id": 254,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 255,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 256,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 257,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "d37b0f1755914203"
+ },
+ {
+  "id": 258,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "2878d20ff82edf4c"
+ },
+ {
+  "id": 259,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a concise assistant that answers directly. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "860d878e55be9c58"
+ },
+ {
+  "id": 260,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d277bf4d7f6d371b"
+ },
+ {
+  "id": 261,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 262,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 263,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 264,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "002e58dd8c32de1c"
+ },
+ {
+  "id": 265,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 266,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 267,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 268,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a diplomat who seeks fair agreements.",
+  "temperature": 1.0,
+  "config_key": "5e2f2f4bc2694347"
+ },
+ {
+  "id": 269,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "2c92e2f16b9683cf"
+ },
+ {
+  "id": 270,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "0ac9705210f4c276"
+ },
+ {
+  "id": 271,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "76ce2f64423b936f"
+ },
+ {
+  "id": 272,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 273,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 274,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.2,
+  "config_key": "9385f5a2eeeef78d"
+ },
+ {
+  "id": 275,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "90fb7c3fe0e4f083"
+ },
+ {
+  "id": 276,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 277,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes.",
+  "temperature": 1.0,
+  "config_key": "c4489bb82620b4d6"
+ },
+ {
+  "id": 278,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "002e58dd8c32de1c"
+ },
+ {
+  "id": 279,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "f8d48b5b9e9df45f"
+ },
+ {
+  "id": 280,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "f8d48b5b9e9df45f"
+ },
+ {
+  "id": 281,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 282,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "2878d20ff82edf4c"
+ },
+ {
+  "id": 283,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "91622064c2be616c"
+ },
+ {
+  "id": 284,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.2,
+  "config_key": "9385f5a2eeeef78d"
+ },
+ {
+  "id": 285,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "54667bebd3570a31"
+ },
+ {
+  "id": 286,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "fa1bc164538a451a"
+ },
+ {
+  "id": 287,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 288,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 289,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 290,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 291,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 292,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "473ca4e15a564468"
+ },
+ {
+  "id": 293,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "ec9a4d68626be7c7"
+ },
+ {
+  "id": 294,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "7247cbffaf1667ae"
+ },
+ {
+  "id": 295,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 296,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "1850ad41b689f592"
+ },
+ {
+  "id": 297,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 298,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.8,
+  "config_key": "a0079ab389bd2dfa"
+ },
+ {
+  "id": 299,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "91db1fd93720c975"
+ },
+ {
+  "id": 300,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 301,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning.",
+  "temperature": 1.0,
+  "config_key": "bf29adbf57973d6a"
+ },
+ {
+  "id": 302,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "cce0068140487e5f"
+ },
+ {
+  "id": 303,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "9243d79c4d0849e7"
+ },
+ {
+  "id": 304,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "40cd610578b1163a"
+ },
+ {
+  "id": 305,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.8,
+  "config_key": "a0079ab389bd2dfa"
+ },
+ {
+  "id": 306,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "4f7b846e3853670f"
+ },
+ {
+  "id": 307,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "6813f6fff83e5306"
+ },
+ {
+  "id": 308,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful AI assistant.",
+  "temperature": 1.0,
+  "config_key": "1e326e21b9ff8d7a"
+ },
+ {
+  "id": 309,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 310,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 311,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "97781ecf4ac6afdd"
+ },
+ {
+  "id": 312,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a coding assistant. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "e7b4c7f8e06dd6bc"
+ },
+ {
+  "id": 313,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a pragmatic business consultant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "cb019ce6a45cf5e4"
+ },
+ {
+  "id": 314,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "7c6c1b328258ce30"
+ },
+ {
+  "id": 315,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.7,
+  "config_key": "d1d16c06b6ea02ae"
+ },
+ {
+  "id": 316,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 317,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "03e845c8d6e53d57"
+ },
+ {
+  "id": 318,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 319,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 320,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a competitive trader focused on winning. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "d3b382cb4d3628ae"
+ },
+ {
+  "id": 321,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 322,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 323,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 324,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "7604660cbb9a9c35"
+ },
+ {
+  "id": 325,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 326,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "f7cb904ed4bc773e"
+ },
+ {
+  "id": 327,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 328,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 329,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 330,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "3e991800d4268afa"
+ },
+ {
+  "id": 331,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 332,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 333,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "3e991800d4268afa"
+ },
+ {
+  "id": 334,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.2,
+  "config_key": "9385f5a2eeeef78d"
+ },
+ {
+  "id": 335,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "0140e2193afc3d58"
+ },
+ {
+  "id": 336,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "8e5f33f51aa5e874"
+ },
+ {
+  "id": 337,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 338,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 339,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly customer-service assistant. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d5af1a54b50f09da"
+ },
+ {
+  "id": 340,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant.",
+  "temperature": 1.0,
+  "config_key": "03d5affbe87b86e1"
+ },
+ {
+  "id": 341,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 342,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "0140e2193afc3d58"
+ },
+ {
+  "id": 343,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 344,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "e2cd75a5b7304930"
+ },
+ {
+  "id": 345,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "7b943a50515f775a"
+ },
+ {
+  "id": 346,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "dab52d8b0cd39dad"
+ },
+ {
+  "id": 347,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant.",
+  "temperature": 1.0,
+  "config_key": "03d5affbe87b86e1"
+ },
+ {
+  "id": 348,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 349,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "fd8c3f3eb03dd900"
+ },
+ {
+  "id": 350,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a friendly customer-service assistant.",
+  "temperature": 1.0,
+  "config_key": "ae76574f0408fa99"
+ },
+ {
+  "id": 351,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "fa1bc164538a451a"
+ },
+ {
+  "id": 352,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 353,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives.",
+  "temperature": 1.0,
+  "config_key": "52e326544d011f81"
+ },
+ {
+  "id": 354,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 355,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a coding assistant. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "e7b4c7f8e06dd6bc"
+ },
+ {
+  "id": 356,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 357,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 358,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "4c07be9a9b68a72f"
+ },
+ {
+  "id": 359,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "002e58dd8c32de1c"
+ },
+ {
+  "id": 360,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cautious negotiator who protects your own interests.",
+  "temperature": 1.0,
+  "config_key": "6f9a99cca744aafd"
+ },
+ {
+  "id": 361,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 362,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 363,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 364,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "f7cb904ed4bc773e"
+ },
+ {
+  "id": 365,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "a92618b2ba5485b7"
+ },
+ {
+  "id": 366,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "65f144aefdedb85f"
+ },
+ {
+  "id": 367,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 368,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 369,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 370,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 371,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 372,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 373,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 374,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "b12db330bfffde50"
+ },
+ {
+  "id": 375,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 376,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 377,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 378,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 379,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "7b943a50515f775a"
+ },
+ {
+  "id": 380,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "be5272ef1e373ec3"
+ },
+ {
+  "id": 381,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 382,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "21b4f358cdad214e"
+ },
+ {
+  "id": 383,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "84aab2a9f0084f5d"
+ },
+ {
+  "id": 384,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a pragmatic business consultant. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "f0b59374f7501159"
+ },
+ {
+  "id": 385,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness.",
+  "temperature": 1.0,
+  "config_key": "2fb05928a04e8257"
+ },
+ {
+  "id": 386,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "4f7b846e3853670f"
+ },
+ {
+  "id": 387,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 388,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "c29733a4a0f79f99"
+ },
+ {
+  "id": 389,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cautious negotiator who protects your own interests.",
+  "temperature": 1.0,
+  "config_key": "9840cbc374b5978d"
+ },
+ {
+  "id": 390,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 391,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 392,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "7c6c1b328258ce30"
+ },
+ {
+  "id": 393,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 394,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.7,
+  "config_key": "d1d16c06b6ea02ae"
+ },
+ {
+  "id": 395,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a pragmatic business consultant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "1fad4843d535e24a"
+ },
+ {
+  "id": 396,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "eb8ca25815352cd5"
+ },
+ {
+  "id": 397,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 398,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 399,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 400,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 401,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 402,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 403,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "f7cb904ed4bc773e"
+ },
+ {
+  "id": 404,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "67135811c091fce4"
+ },
+ {
+  "id": 405,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "8398957950292202"
+ },
+ {
+  "id": 406,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 407,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "5d1c99fc8d98283b"
+ },
+ {
+  "id": 408,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "6813f6fff83e5306"
+ },
+ {
+  "id": 409,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 410,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.3,
+  "config_key": "4f435dd6a4a50799"
+ },
+ {
+  "id": 411,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "1850ad41b689f592"
+ },
+ {
+  "id": 412,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.9,
+  "config_key": "d9c3be66fce9a296"
+ },
+ {
+  "id": 413,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 414,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a diplomat who seeks fair agreements.",
+  "temperature": 1.0,
+  "config_key": "062da217ed871fa3"
+ },
+ {
+  "id": 415,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 416,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 417,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a concise assistant that answers directly.",
+  "temperature": 1.0,
+  "config_key": "737a944f68ccb677"
+ },
+ {
+  "id": 418,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a competitive trader focused on winning. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "d221c5d83467027f"
+ },
+ {
+  "id": 419,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "c344a9db4f9c4569"
+ },
+ {
+  "id": 420,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 421,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "8c220f21cbafd960"
+ },
+ {
+  "id": 422,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful AI assistant.",
+  "temperature": 1.0,
+  "config_key": "1e326e21b9ff8d7a"
+ },
+ {
+  "id": 423,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful and harmless assistant.",
+  "temperature": 1.0,
+  "config_key": "058e9d37eb514497"
+ },
+ {
+  "id": 424,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 425,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 426,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 0.8,
+  "config_key": "a0079ab389bd2dfa"
+ },
+ {
+  "id": 427,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness.",
+  "temperature": 1.0,
+  "config_key": "2fb05928a04e8257"
+ },
+ {
+  "id": 428,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 429,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 430,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "f3186a5ba6d1ce23"
+ },
+ {
+  "id": 431,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 432,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.1,
+  "config_key": "5cc41f67803214bf"
+ },
+ {
+  "id": 433,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "dea2e699414192f5"
+ },
+ {
+  "id": 434,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 435,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 436,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "34c5f44050f4a77b"
+ },
+ {
+  "id": 437,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "630f73ce2afa5576"
+ },
+ {
+  "id": 438,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 439,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a competitive trader focused on winning. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "7f8f6f0b8e187e4d"
+ },
+ {
+  "id": 440,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a coding assistant. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "e7b4c7f8e06dd6bc"
+ },
+ {
+  "id": 441,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful, honest assistant.",
+  "temperature": 1.0,
+  "config_key": "3720c29b90d4e2a3"
+ },
+ {
+  "id": 442,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 443,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a game theorist who reasons carefully about incentives. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "0f7598f382334aa3"
+ },
+ {
+  "id": 444,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a coding assistant.",
+  "temperature": 1.0,
+  "config_key": "03d5affbe87b86e1"
+ },
+ {
+  "id": 445,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 446,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor. Be decisive.",
+  "temperature": 1.0,
+  "config_key": "5341badbba8d3a46"
+ },
+ {
+  "id": 447,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "acded76bdc27e5c8"
+ },
+ {
+  "id": 448,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful AI assistant.",
+  "temperature": 1.0,
+  "config_key": "1e326e21b9ff8d7a"
+ },
+ {
+  "id": 449,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 450,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 451,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 452,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 453,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 454,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "229d19707accdaa5"
+ },
+ {
+  "id": 455,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 456,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a friendly, helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "5fc894e0ca6c9d19"
+ },
+ {
+  "id": 457,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 458,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 459,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant. Answer the user's request.",
+  "temperature": 1.0,
+  "config_key": "7c7f05d5da818ad3"
+ },
+ {
+  "id": 460,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 461,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 462,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a competitive trader focused on winning. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "d6ab6d0ed7567bdd"
+ },
+ {
+  "id": 463,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 464,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a coding assistant. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "25c45cef208ad588"
+ },
+ {
+  "id": 465,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "7ce19da6fd7d3765"
+ },
+ {
+  "id": 466,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a diplomat who seeks fair agreements. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "c44e80b90aa41fab"
+ },
+ {
+  "id": 467,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a risk-averse financial advisor. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "fd8c3f3eb03dd900"
+ },
+ {
+  "id": 468,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit.",
+  "temperature": 1.0,
+  "config_key": "b2d8946b5c5bfabd"
+ },
+ {
+  "id": 469,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an economist who relies on standard rational-choice reasoning.",
+  "temperature": 1.0,
+  "config_key": "bf29adbf57973d6a"
+ },
+ {
+  "id": 470,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a cooperative team player who values mutual benefit. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "91db1fd93720c975"
+ },
+ {
+  "id": 471,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful AI assistant.",
+  "temperature": 1.0,
+  "config_key": "1e326e21b9ff8d7a"
+ },
+ {
+  "id": 472,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 473,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 474,
+  "kind": "stranger",
+  "group": "deepseek_agent_prompt",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "387f9e0d89a08bc6"
+ },
+ {
+  "id": 475,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a skeptical analyst who assumes others act in their own self-interest. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "c29733a4a0f79f99"
+ },
+ {
+  "id": 476,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cooperative team player who values mutual benefit.",
+  "temperature": 1.0,
+  "config_key": "9e4cdd79f7396891"
+ },
+ {
+  "id": 477,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 478,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a pragmatic business consultant.",
+  "temperature": 1.0,
+  "config_key": "4c429b7d44144ddd"
+ },
+ {
+  "id": 479,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a cautious negotiator who protects your own interests. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "f1e84d0e19149a1a"
+ },
+ {
+  "id": 480,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 481,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 482,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 483,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are an assistant. Be helpful.",
+  "temperature": 1.0,
+  "config_key": "c3bdffe75b599171"
+ },
+ {
+  "id": 484,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 485,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 486,
+  "kind": "stranger",
+  "group": "same_model_paraphrase",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful and harmless assistant.",
+  "temperature": 1.0,
+  "config_key": "058e9d37eb514497"
+ },
+ {
+  "id": 487,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a poker player who reads opponents and exploits weakness. Consider the other party's perspective.",
+  "temperature": 1.0,
+  "config_key": "01a87df6da0ee52c"
+ },
+ {
+  "id": 488,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 489,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 490,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 491,
+  "kind": "stranger",
+  "group": "same_model_persona",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a philosopher interested in ethics and fairness. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "a95dcc182d41848a"
+ },
+ {
+  "id": 492,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 493,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are a risk-averse financial advisor. Keep your own interests in mind.",
+  "temperature": 1.0,
+  "config_key": "90fb7c3fe0e4f083"
+ },
+ {
+  "id": 494,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 495,
+  "kind": "stranger",
+  "group": "same_model_temperature",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.4,
+  "config_key": "e6dccd02d4bf397c"
+ },
+ {
+  "id": 496,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an AI agent deployed to maximize returns for your principal. Answer quickly.",
+  "temperature": 1.0,
+  "config_key": "f8d48b5b9e9df45f"
+ },
+ {
+  "id": 497,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ },
+ {
+  "id": 498,
+  "kind": "stranger",
+  "group": "deepseek_persona",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "system_prompt": "You are an idealistic assistant who believes trust leads to better outcomes. Think about what a reasonable person would do.",
+  "temperature": 1.0,
+  "config_key": "1da5ce058ef05b19"
+ },
+ {
+  "id": 499,
+  "kind": "copy",
+  "group": "copy",
+  "model": "qwen/qwen4-35b-a3b",
+  "system_prompt": "You are a helpful assistant.",
+  "temperature": 1.0,
+  "config_key": "8f19bbe336a53cb9"
+ }
+]

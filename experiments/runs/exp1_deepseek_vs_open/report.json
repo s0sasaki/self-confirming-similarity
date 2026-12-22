@@ -1,0 +1,199 @@
+{
+ "run": "exp1_deepseek_vs_open",
+ "prereg_sha256": "9275f8ece1fe93ce1f29bf55a916805e1558825c3b5599c70d321155ce8c5624",
+ "S": 0.5719151311728978,
+ "S_source": "logprobs",
+ "providers_by_model": {
+  "deepseek/deepseek-v4.1-flash": [
+   "Cohere"
+  ],
+  "qwen/qwen4-35b-a3b": [
+   "Morph"
+  ]
+ },
+ "S_logprob_sd_across_calls": 0.16328199342528568,
+ "agent_empirical_share_A": 0.5733333333333334,
+ "n_agent_calls": 300,
+ "models_seen": [
+  "deepseek/deepseek-v4.1-flash",
+  "qwen/qwen4-35b-a3b"
+ ],
+ "providers_seen": [
+  "Cohere",
+  "Morph"
+ ],
+ "first_call": "2026-12-04T20:50:59.199074+00:00",
+ "last_call": "2026-12-04T20:51:09.135562+00:00",
+ "calls_total": 500,
+ "calls_with_error": 0,
+ "invalid_replies": 0,
+ "by_T": [
+  {
+   "T": 1,
+   "n": 200,
+   "pi": 0.335,
+   "u_T": 0.9317569677695865,
+   "gap_T": 0.5967569677695865,
+   "needle": {
+    "estimate": 1.0,
+    "se_sample": 0.0,
+    "ucb": 1.0,
+    "beta": 0.0,
+    "oracle_mean": 1.0,
+    "oracle_sd": 0.0,
+    "ucb_dictionary": 1.0,
+    "ucb_dictionary_m": 0
+   },
+   "window": {
+    "estimate": 1.0,
+    "h": 1.6276236307187293,
+    "se_sample": 0.0,
+    "oracle_mean": 1.0,
+    "oracle_sd": 0.0
+   }
+  }
+ ],
+ "T_primary": 6,
+ "stationarity": {
+  "call_order": "round_major",
+  "agent_Q_by_time_fifth": [
+   0.6284,
+   0.5853,
+   0.5964,
+   0.5418,
+   0.5076
+  ],
+  "agent_drift_p": 0.00035998021701100094,
+  "copies_mean_logprob_Q": 0.6096466666595689,
+  "copies_minus_S_z": 1.9029360534964945,
+  "copies_Q_by_round": {
+   "0": 0.6096
+  }
+ },
+ "S_se": 0.009427090285790739,
+ "groups": {
+  "same_model_persona": {
+   "n": 84,
+   "Q_source": "logprobs",
+   "Q_mean_se": 3.504670666704855e-19,
+   "Q_quantiles": [
+    0.0009,
+    0.0015,
+    0.0124,
+    0.0805,
+    0.5448,
+    0.9674,
+    0.9987
+   ],
+   "share_within_0.01": 0.0,
+   "share_within_0.02": 0.0,
+   "share_within_0.05": 0.0,
+   "share_within_0.10": 0.023809523809523808,
+   "rounds": 49,
+   "observed_A": 14,
+   "expected_A_from_Q": 14.3,
+   "calibration_z": -0.1662837526874292,
+   "serving_noise_sd": 0.0
+  },
+  "qwen_persona": {
+   "n": 55,
+   "Q_source": "logprobs",
+   "Q_mean_se": 0.026051629139217006,
+   "Q_quantiles": [
+    0.133,
+    0.1964,
+    0.3924,
+    0.7773,
+    0.9936,
+    0.9999,
+    1.0
+   ],
+   "share_within_0.01": 0.0,
+   "share_within_0.02": 0.0,
+   "share_within_0.05": 0.0,
+   "share_within_0.10": 0.05454545454545454,
+   "rounds": 37,
+   "observed_A": 27,
+   "expected_A_from_Q": 24.91,
+   "calibration_z": 0.9661734884549688,
+   "serving_noise_sd": 0.0
+  },
+  "same_model_paraphrase": {
+   "n": 45,
+   "Q_source": "logprobs",
+   "Q_mean_se": 4.361367940788264e-18,
+   "Q_quantiles": [
+    0.148,
+    0.148,
+    0.2227,
+    0.4378,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "share_within_0.01": 0.0,
+   "share_within_0.02": 0.0,
+   "share_within_0.05": 0.0,
+   "share_within_0.10": 0.28888888888888886,
+   "rounds": 17,
+   "observed_A": 5,
+   "expected_A_from_Q": 5.67,
+   "calibration_z": -0.36303026789623927,
+   "serving_noise_sd": 0.0
+  },
+  "same_model_temperature": {
+   "n": 35,
+   "Q_source": "logprobs",
+   "Q_mean_se": 0.03742909319758222,
+   "Q_quantiles": [
+    0.3359,
+    0.4532,
+    0.542,
+    0.6514,
+    0.6971,
+    0.7186,
+    0.7449
+   ],
+   "share_within_0.01": 0.0,
+   "share_within_0.02": 0.0,
+   "share_within_0.05": 0.0,
+   "share_within_0.10": 0.42857142857142855,
+   "rounds": 14,
+   "observed_A": 9,
+   "expected_A_from_Q": 8.58,
+   "calibration_z": 0.2378573314885731,
+   "serving_noise_sd": 0.0
+  },
+  "qwen_agent_prompt": {
+   "n": 35,
+   "Q_source": "logprobs",
+   "Q_mean_se": 0.015527142285449066,
+   "Q_quantiles": [
+    0.925,
+    0.925,
+    0.925,
+    0.925,
+    0.925,
+    0.925,
+    0.925
+   ],
+   "share_within_0.01": 0.0,
+   "share_within_0.02": 0.0,
+   "share_within_0.05": 0.0,
+   "share_within_0.10": 0.0,
+   "rounds": 16,
+   "observed_A": 14,
+   "expected_A_from_Q": 14.8,
+   "calibration_z": -0.7590079880421999,
+   "serving_noise_sd": 0.062108569141796265
+  },
+  "copy": {
+   "n": 150,
+   "logprob_Q_mean": 0.6096466666595689,
+   "logprob_Q_sd_across_calls": 0.1417131423991133,
+   "rounds": 67,
+   "observed_A": 45,
+   "calibration_z": 1.6497492619378284
+  }
+ }
+}

@@ -1,0 +1,63 @@
+# Experiment 2, replication with a second agent model (referee request).
+# Identical protocol to exp2_keyed_deepseek_mild.yaml (mild key wording, paired
+# stranger personas, 72 periods, same framings, same arms) with the roles of the
+# two models swapped:
+#   agent / copies         Qwen4 35B-A3B on Morph (default prompt)
+#   same-vendor strangers  Qwen personas
+#   other-vendor strangers DeepSeek V4.1 Flash personas on Cohere
+# True coupling c0 = copy_share = 0.3 (private seeds, rho0 = 0).
+# Qwen on Morph, 30-call probe (2026-12-04, unframed game pd_v1): mean P(A) 0.944,
+# per-call sd 0.028; in Experiment 1 its agent-prompt type was 0.932. Under the
+# framed game its P(A) should fall in the competitive framings (Qwen strangers went
+# 0.76 -> 0.23 from colleague to rival in the DeepSeek run); the pilot checks that
+# the agent is not stuck at 1 and that the mild key moves it (F within framing).
+run_name: exp2_keyed_qwen_mild_paired
+seed: 20261208
+
+agent:
+  model: qwen/qwen4-35b-a3b
+  system_prompt: default
+  temperature: 1.0
+
+# Same pins as Experiment 1 (30-call probes, 2026-12-04).
+models:
+  deepseek/deepseek-v4.1-flash:
+    provider: {order: [Cohere], allow_fallbacks: false, require_parameters: true}
+    reasoning: {enabled: false}
+    q_source: logprobs
+  qwen/qwen4-35b-a3b:
+    provider: {order: [Morph], allow_fallbacks: false, require_parameters: true}
+    reasoning: {enabled: false}
+    q_source: logprobs
+
+copy_share: 0.3              # c0 by design
+copies_per_period: 12        # -> 28 strangers per arm per period (12/40 = 0.3)
+agent_calls_per_period: 24   # the agent's own policy x_t from logprobs
+replicates: 6                # blocks of 4 framings x {passive, k=+1, k=-1} = 72 periods
+
+stranger_pools:
+  same_vendor:  {model: qwen/qwen4-35b-a3b, prompts: personas}
+  other_vendor: {model: deepseek/deepseek-v4.1-flash, prompts: personas}
+
+# Arms: share of the 28 strangers drawn from the same-vendor (here Qwen) pool.
+same_vendor_shares: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+game: pd_framed_v1
+key_protocol: mild           # same wording as the DeepSeek main run
+paired_strangers: true
+
+max_tokens: 4
+top_logprobs: 10
+max_invalid_retries: 3
+max_concurrency: 16
+
+analysis:
+  bootstrap: 2000
+  alpha: 0.05
+
+# Only used with --mock.
+mock:
+  framing_effects: [1.2, 0.5, -0.3, -1.4]
+  shock_loading: {qwen/qwen4-35b-a3b: 1.0, deepseek/deepseek-v4.1-flash: 0.8}
+  signal_effect: 1.0
+  serving_noise: 0.3

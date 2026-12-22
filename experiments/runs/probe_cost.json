@@ -1,0 +1,52 @@
+[
+ {
+  "delta": 0.12631938633809037,
+  "payoff_passive": 2.1670679438330724,
+  "cost_total": 0.07764889569224498,
+  "cost_spread": 0.010691679039822872,
+  "cost_level": 0.06695721665242205,
+  "probe": "DeepSeek, mild (main run)",
+  "halfwidth": 0.09647639800201498,
+  "hw_kind": "observed"
+ },
+ {
+  "delta": 0.23126575200659094,
+  "payoff_passive": 2.0816399811908273,
+  "cost_total": -0.06187250944803696,
+  "cost_spread": 0.01653757083777157,
+  "cost_level": -0.07841008028580848,
+  "probe": "Qwen, medium (main run)",
+  "halfwidth": 0.06298630435819544,
+  "hw_kind": "observed"
+ },
+ {
+  "delta": 0.06684669567875413,
+  "payoff_passive": 2.0706976728204514,
+  "cost_total": -0.0704117020873063,
+  "cost_spread": 0.0019866065035210236,
+  "cost_level": -0.07239830859082697,
+  "probe": "Qwen, mild (agent-only check)",
+  "halfwidth": 0.21791017335421975,
+  "hw_kind": "projected"
+ },
+ {
+  "delta": 0.2006132790643802,
+  "payoff_passive": 2.0706976728204514,
+  "cost_total": -0.08499453436383636,
+  "cost_spread": 0.013173651950639319,
+  "cost_level": -0.09816818631447566,
+  "probe": "Qwen, medium (agent-only check)",
+  "halfwidth": 0.07261022356770024,
+  "hw_kind": "projected"
+ },
+ {
+  "delta": 0.3251150209928652,
+  "payoff_passive": 2.0706976728204514,
+  "cost_total": -0.15197917062673622,
+  "cost_spread": 0.03301573827814355,
+  "cost_level": -0.18499490890487996,
+  "probe": "Qwen, strong (agent-only check)",
+  "halfwidth": 0.04480437415358226,
+  "hw_kind": "projected"
+ }
+]

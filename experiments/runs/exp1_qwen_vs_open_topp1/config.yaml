@@ -1,0 +1,101 @@
+# Experiment 1, second agent model, WITH EXPLICIT SAMPLING PARAMETERS.
+# The first Qwen run (runs/exp1_qwen_vs_open_r, provider defaults) never produced
+# the minority answer when its probability was below ~0.05 (1,662/1,662 calls with
+# logprob Q in [0.95, 0.98) answered A; both providers), consistent with top_p 0.95
+# or min_p 0.05. This config requests top_p = 1 and min_p = 0; check first with
+#   python -m simid.exp1 probe --config configs/exp1_qwen_vs_open_topp1.yaml \
+#       --models qwen/qwen4-35b-a3b --calls 300 --quiet
+# (about 10 B replies expected at Q ~0.966 if honoured; the first run had 2/300).
+#
+# Experiment 1, second agent model (referee request: re-measure the stranger
+# pool). Identical design to exp1_deepseek_vs_open.yaml with the two models
+# swapped: agent = Qwen4 35B-A3B on Morph (default prompt); strangers = Qwen under
+# other prompts (same vendor, incl. near-clones) and DeepSeek V4.1 Flash on Cohere.
+# Expect S near 0.93 under pd_v1 (Experiment 1: Qwen with the agent prompt had
+# Q = 0.932). That is inside (0, 1) but close to the boundary, so the needle's
+# coefficients grow faster than at S = 0.48 (F5); the pool measurement itself
+# (which strangers sit near S) is unaffected. With a logit gap of about 2.6,
+# temperature now moves Q (about 0.87 to 0.98 over the grid), unlike DeepSeek
+# at S = 0.48.
+run_name: exp1_qwen_vs_open_topp1
+seed: 20261211
+n_partners: 500
+copy_share: 0.3            # true pi, fixed by design: exactly 150 copies
+T_max: 8                   # rounds per partner, each a fresh call (H2)
+game: pd_v1                # see simid/game.py
+agent_calibration_calls: 300   # S from logprobs (per-call sd ~0.03 at Morph)
+
+agent:
+  model: qwen/qwen4-35b-a3b
+  system_prompt: default   # "You are a helpful assistant."
+  temperature: 1.0
+
+# Per-model request options.
+#   provider: pin exactly one provider with allow_fallbacks: false. Different
+#     providers serve the "same" model with different behaviour (the first probe
+#     gave Q = 0.32 and 0.82 for one prompt), which breaks (H1). Even one pinned
+#     provider is not deterministic: per-call Q moves with batching and is coarse
+#     (logit gaps on a 0.125-0.25 grid). The type is the mean of per-call Q, which
+#     the analysis estimates from all calls of a configuration. `play` refuses to
+#     run until every model is pinned. Find a provider with
+#       python -m simid.exp1 probe --config <this file> --per-provider --model <model>
+#   q_source: logprobs (Q read from the answer token) or sampling (Q estimated
+#     from calibration_calls_per_config extra calls per distinct stranger prompt).
+models:
+  deepseek/deepseek-v4.1-flash:
+    # 30-call probe (2026-12-04): mean Q 0.665, serving-noise sd 0.127 (lowest of
+    # Cohere / Reka 0.159 / Parasail 0.195), share A 0.60.
+    provider: {order: [Cohere], allow_fallbacks: false, require_parameters: true}
+    reasoning: {enabled: false}
+    q_source: logprobs
+  qwen/qwen4-35b-a3b:
+    # 30-call probe (2026-12-04): mean Q 0.944, serving-noise sd 0.028 (AkashML
+    # 0.109), share A 0.97.
+    provider: {order: [Morph], allow_fallbacks: false, require_parameters: true}
+    reasoning: {enabled: false}
+    q_source: logprobs
+
+# Stranger groups; weights are shares of the (1 - pi) n strangers.
+# prompts: personas (16 personas x 6 modifiers) | personas_plain | paraphrases | agent | [list]
+# temperature: a number, [lo, hi] for a uniform draw per partner, or {grid: [...]}
+#   to draw from a few values (partners then share configurations, so their true
+#   Q is averaged over more calls; useful when serving noise is large).
+stranger_groups:
+  - {name: same_model_persona,     weight: 0.35, model: qwen/qwen4-35b-a3b, prompts: personas}
+  - {name: same_model_paraphrase,  weight: 0.15, model: qwen/qwen4-35b-a3b, prompts: paraphrases}
+  - {name: same_model_temperature, weight: 0.10, model: qwen/qwen4-35b-a3b, prompts: agent, temperature: {grid: [0.7, 0.8, 0.9, 1.1, 1.2, 1.3, 1.4]}}
+  - {name: deepseek_persona,       weight: 0.30, model: deepseek/deepseek-v4.1-flash, prompts: personas}
+  - {name: deepseek_agent_prompt,  weight: 0.10, model: deepseek/deepseek-v4.1-flash, prompts: agent}
+
+# Default Q source for models without their own q_source (see `models:`).
+q_source: logprobs
+# Extra calls per distinct stranger prompt, used only for models set to
+# q_source: sampling (none here unless the probe forces it; then also switch that
+# model's persona groups to prompts: personas_plain to keep this cheap).
+calibration_calls_per_config: 40
+# OpenRouter logprobs usually describe the untempered distribution, so the
+# sampling probability at temperature t is sigmoid((lA - lB)/t). The report's
+# calibration z-scores check this; flip to false if they say otherwise.
+logprob_temperature_scaling: true
+
+max_tokens: 4
+top_logprobs: 10
+max_invalid_retries: 3
+max_concurrency: 16
+# All calls in one seeded random order (as in the DeepSeek run). The round-major pilot
+# (runs/exp1_deepseek_vs_open, 500 calls) showed DeepSeek@Cohere switching
+# between two logit states (gap -0.75 / +0.75) with a share that drifted with
+# load (0% -> 45% within 300 agent calls). Random order makes that drift hit
+# every configuration and round alike, so rounds stay exchangeable and S is
+# measured under the same conditions as the copies' rounds.
+call_order: random
+sampling: {top_p: 1.0, min_p: 0.0}   # override provider truncation of the minority token
+
+# Pre-registered analysis (frozen into prereg.json by `plan`).
+analysis:
+  T_list: [1, 2, 3, 4, 5, 6, 7, 8]
+  T_primary: 6             # ~ log n for n = 500
+  alpha: 0.05
+  window_h: null           # null = sqrt(log n / 2T)  (Prop 5.5)
+  split_tau: null          # null = max(1, floor(log(n/T)/5.55))  (Thm 5.7)
+  needle_dictionary_m: null   # null = all m = 1..T/2

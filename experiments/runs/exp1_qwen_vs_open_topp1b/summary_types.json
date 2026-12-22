@@ -1,0 +1,1472 @@
+{
+ "S": 0.9688123051825683,
+ "strangers": [
+  {
+   "group": "same_model_persona",
+   "Q": 0.8630917366649098
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9999967112512599
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.07844844189877005
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9933071504161716
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9579122724875447
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5621765008857981
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7310585727705126
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.98045123869389
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5511395914362623
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8473156236416868
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.4454294617937358
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9798901614906949
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9342219502642389
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8807970842774974
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.163216378242523
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9926617143851865
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6762796928319261
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9986749774882011
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9342219502642389
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9579122724875447
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.998498817679571
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.001501181463546087
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5717922386767015
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.12219142198138558
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9342219502642389
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9918748524785804
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.798454284075999
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0011937548600716456
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9601443043242183
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9697790677248167
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.047425868128681874
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9999339478525034
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.40733340004593027
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.060003502048516844
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.39604505194984396
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0860026992058359
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.3456848771564176
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.2445195133241121
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9847846470826864
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.042087728966949636
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.2450849356117835
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.11920292358664392
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.11920292202211755
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.37754066879814535
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9918748524785804
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.001325022197539986
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9975273770974157
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9900541996110374
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.4454294617937358
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5621765008857981
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.3546288396505679
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5621765008857981
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.007430999688780075
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.08509892956687316
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.02392624878392565
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.08139927356458698
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9996646496768791
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7527695668056731
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.14804719424781276
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.32670607628160786
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9926617143851865
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9910395808229189
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.798454284075999
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6762796928319261
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9149009674340166
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8653576531691698
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9299947016581749
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7537249857003653
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.40733340004593027
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5621765008857981
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.1287630169601251
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.37754066879814535
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7310585727705126
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9311895337691384
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.08139927356458698
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9890335992635488
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9157326081546976
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.16451646564557912
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0009110512327595025
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.4454294617937358
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.4317982940863596
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.3546288396505679
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0019267347089968062
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9900541996110374
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9046505301949697
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9046505267461572
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.1753548625586212
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.001325022197539986
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8290996356455334
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.939735824779937
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7339486594381908
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9399133515202799
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.12219142198138558
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.43377214952747145
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9999339478525034
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.46879062662624377
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.98045123869389
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.03308597517092889
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7339486594381908
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0010322309458819184
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9918748524785804
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9798901614906949
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5927386809354793
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.006661830599542888
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.017054916997302626
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9903404729990517
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9900541996110374
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9486642106995508
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9486642106995508
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6762796928319261
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.798454284075999
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9299947016581749
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9601443043242183
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0008040860445480187
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9311895337691384
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9910395808229189
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.3653459722361586
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9875683505893739
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.37788112086836756
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.2734207953371056
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.12219142198138558
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9933071504161716
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.2734207953371056
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8807970842774974
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9486642106995508
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.08324264924446123
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.18210997180062416
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.22270014398423357
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.37754066879814535
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7888057145385405
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8630917366649098
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.798454284075999
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7746287362472852
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9595081734823542
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8290996356455334
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7982530284271687
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.5
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9486642106995508
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.1287630169601251
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9998611575157995
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7746287362472852
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.042087728966949636
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.042087728966949636
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7888057145385405
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.6513548601242201
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9486642106995508
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9890335992635488
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9706877681958818
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9918748524785804
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.2450849356117835
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9999599363093418
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.001325022197539986
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9875683505893739
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.98593637602321
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.02931223011538168
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.04742586913845881
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9399133498259924
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.39604505194984396
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9875683505893739
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9900541996110374
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9533398730463745
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9399133515202799
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9140276717811757
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6073886236228404
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8653576531691698
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0013250223508182494
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9926617143851865
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8473156236416868
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.026376718503119078
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.995929861502641
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.029312229373411287
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7310585825622435
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7310585825622435
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9486642106995508
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.40733340004593027
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7007155359063401
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9986749776818994
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9149009674340166
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.40733340004593027
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.29792252448376283
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0011937548600716456
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7461703563123592
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9149009674340166
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9988391707195527
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6215688414540141
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9706877681958818
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9476667735863624
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6073886236228404
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.12219142198138558
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7746287362472852
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.40733340004593027
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.029312229373411287
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.4073331079686891
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.11920292202211755
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.017054916997302626
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0011937548600716456
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.43782349911420193
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9933071504161716
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.14444163442373853
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.43782349911420193
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.8258419399304227
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9900541996110374
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0009110512327595025
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.006661830599542888
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0013250223508182494
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9926617143851865
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.12710573984473103
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.3486449647542468
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.029312229373411287
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.24508499833090408
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9625970404191206
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.8633005388414035
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9533398730463745
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9342219502642389
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.001325022197539986
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9792553338819742
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9910395808229189
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.45407775079930457
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.16451646564557912
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.988700413942718
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9995694427817914
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9399133515202799
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8807970842774974
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9875683505893739
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.8258419399304227
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.14804719424781276
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9601443043242183
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.22270012850745968
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9465968197409035
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.19025795608281149
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0008040860445480187
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.6073886236228404
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9830977547357984
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.037326883863690125
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9149009674340166
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.7527695668056731
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9770226322643691
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9399133515202799
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9999339478525034
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9623886178413363
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9208201630683576
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.02392624878392565
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.3653459722361586
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.012431653334352118
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9986749774882011
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9988391707195527
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.939735824779937
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.02931223011538168
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.98593637602321
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.9399133515202799
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "deepseek_agent_prompt",
+   "Q": 0.35593304865973224
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.0009110512327595025
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9999967112524805
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.07585814204618785
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.7772998646367869
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8175744791765727
+  },
+  {
+   "group": "same_model_paraphrase",
+   "Q": 0.8807970842774974
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.14804719239327382
+  },
+  {
+   "group": "same_model_persona",
+   "Q": 0.9324533038216399
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.1287630169601251
+  },
+  {
+   "group": "same_model_temperature",
+   "Q": 0.9241418246857201
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.042087728966949636
+  },
+  {
+   "group": "deepseek_persona",
+   "Q": 0.9924227600487753
+  }
+ ],
+ "gap_vs_local_mass": [
+  {
+   "T": 1,
+   "gap": 0.450759671170956,
+   "mu_within_1_over_T": 0.7
+  },
+  {
+   "T": 2,
+   "gap": 0.3647231917491299,
+   "mu_within_1_over_T": 0.42
+  },
+  {
+   "T": 4,
+   "gap": 0.30983976604794883,
+   "mu_within_1_over_T": 0.384
+  },
+  {
+   "T": 6,
+   "gap": 0.2906276614689506,
+   "mu_within_1_over_T": 0.342
+  },
+  {
+   "T": 8,
+   "gap": 0.2443505821845188,
+   "mu_within_1_over_T": 0.308
+  },
+  {
+   "T": 12,
+   "gap": 0.17698940149958042,
+   "mu_within_1_over_T": 0.286
+  },
+  {
+   "T": 16,
+   "gap": 0.15885812608011324,
+   "mu_within_1_over_T": 0.282
+  },
+  {
+   "T": 24,
+   "gap": 0.09958155064265549,
+   "mu_within_1_over_T": 0.234
+  },
+  {
+   "T": 32,
+   "gap": 0.06858626817454305,
+   "mu_within_1_over_T": 0.216
+  },
+  {
+   "T": 48,
+   "gap": 0.04228369502345039,
+   "mu_within_1_over_T": 0.12
+  },
+  {
+   "T": 64,
+   "gap": 0.02676242829863093,
+   "mu_within_1_over_T": 0.088
+  },
+  {
+   "T": 96,
+   "gap": 0.012379211533269832,
+   "mu_within_1_over_T": 0.038
+  },
+  {
+   "T": 128,
+   "gap": 0.007790653202373974,
+   "mu_within_1_over_T": 0.028
+  }
+ ]
+}
